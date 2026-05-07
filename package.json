@@ -1,0 +1,19 @@
+{
+  "name": "mcp-financial",
+  "version": "0.1.0",
+  "description": "Financial MCP server for Oracle fleet — market data, portfolio, trading with guardrails",
+  "type": "module",
+  "scripts": {
+    "start": "bun src/index.ts",
+    "dev": "bun --watch src/index.ts",
+    "typecheck": "bun x tsc --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "ccxt": "^4.4.0"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.7.0"
+  }
+}
